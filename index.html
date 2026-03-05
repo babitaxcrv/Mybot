@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanilla Web App</title>
+    <style>
+        /* Vanilla CSS - No SCSS/Tailwind build steps required */
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f9;
+            color: #333;
+            text-align: center;
+        }
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        button {
+            background-color: #0056b3;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #004494;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Vanilla App Ready</h1>
+        <p>This file contains zero build syntax and no external imports.</p>
+        
+        <button id="interaction-btn">Click to Test</button>
+        <p id="status-message"></p>
+    </div>
+
+    <script>
+        // Pure Vanilla JavaScript - No ES modules, imports, or React/Vue/Svelte syntax
+        document.addEventListener('DOMContentLoaded', function() {
+            var btn = document.getElementById('interaction-btn');
+            var statusMessage = document.getElementById('status-message');
+            var clickCount = 0;
+
+            btn.addEventListener('click', function() {
+                clickCount++;
+                statusMessage.textContent = 'Script is working! Clicks: ' + clickCount;
+                statusMessage.style.color = '#28a745';
+                statusMessage.style.fontWeight = 'bold';
+            });
+        });
+    </script>
+</body>
+</html>
